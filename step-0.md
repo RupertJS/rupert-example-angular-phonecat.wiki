@@ -1,4 +1,4 @@
-# **Step 0** A Project Is Born
+# *Step 0* - A Project Is Born
 
 Welcome to the Angular Phonecat tutorial using the Rupert application framework. By combining best practices and established technologies, Rupert makes developing Web applications a breeze. Using straightforward configuration options, Rupert handles nearly all the infrastructure and automated project management portions of your application, allowing you to focus on writing code that makes your application more useful, rather than code to just start a web server.
 
