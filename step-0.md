@@ -73,6 +73,18 @@ Run `npm start` to see your nascent project in the browser.
 
 ![The project]()
 
+Create a new commit, with the genesis of the project!
+
+```
+git status
+git add .
+git commit -m 'Phonecat application with bare Rupert'
+```
+
+![First commit!]()
+
+Congratulations! You've gone from an empty folder to a complete working HTML5 application! Now it just needs some features ;)
+
 Remember these commands:
 
 ```
