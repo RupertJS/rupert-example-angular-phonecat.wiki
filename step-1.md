@@ -39,6 +39,14 @@ body {
 }
 ```
 
+And finally a javascript file `./src/client/main.js`, to pull all the pieces together:
+
+```javascript
+angular.module('phonecat', [
+  'main.template'
+]);
+```
+
 Save these files, make sure Rupert is running (run `npm start` if it is not), and visit the page in your browser.
 
 ![Including a temlpate]()
