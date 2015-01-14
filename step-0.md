@@ -6,11 +6,11 @@ In this step, we are going to 1) start a new project on Github, 2) download an a
 
 Let's start by creating a new project on Github. Give it a name and a description, and let Github generate a README and LICENSE.
 
-![New Project on Github]()
+![New Project on Github](./step-00/new_repo.png)
 
 Clone your project locally.
 
-![git clone]()
+![git clone](./step-00/clone_repo.png)
 
 `cd` into the new directory, and download the Rupert Bare example project.
 
@@ -18,13 +18,13 @@ Clone your project locally.
 curl https://raw.githubusercontent.com/RupertJS/rupert-grunt/master/dist/bare.tgz | tar x
 ```
 
-![Curl bare project]()
+![Curl bare project](./step-00/extract_rupert.png)
 
 Run `npm init`, to set up your initial project configuration. Most defaults should be correct.
 
-![npm init]()
+![npm init](./step-00/npm_inut.png)
 
-![npm about to write]()
+![npm about to write](./step-00/npm_init_continued.png)
 
 Install the required dependencies, then install two Rupert plugins - Angular and Bootstrap.
 
@@ -33,7 +33,7 @@ npm install
 npm install --save rupert-plugin-angular rupert-plugin-bootstrap
 ```
 
-![npm install dependencies]()
+![npm install dependencies](./step-00/npm_install.png)
 
 Edit `./src/client/index.html`. Add `ng-app="phonecat"` to the `<html>` tag. Add "`Rupert Phonecat`" to the `title` tag. Remove the `bootstrap` line, and uncomment the `bootstrap-responsive` line. Remove the lines for Cordova and Sockets. Your final index file should look like this:
 
@@ -63,15 +63,15 @@ Edit `./src/client/index.html`. Add `ng-app="phonecat"` to the `<html>` tag. Add
 
 Run `npm test` and `npm run features` to verify nothing in the dependencies has become an issue or outdated.
 
-![npm tests running]()
+![npm tests running](./step-00/unit_tests.png)
 
-![npm feature tests run]()
+![npm feature tests run](./step-00/feature_tests.png)
 
 Run `npm start` to see your nascent project in the browser.
 
-![npm start]()
+![npm start](./step-00/npm_start.png)
 
-![The project]()
+![The project](./step-00/blank_app.png)
 
 Create a new commit, with the genesis of the project!
 
@@ -81,7 +81,7 @@ git add .
 git commit -m 'Phonecat application with bare Rupert'
 ```
 
-![First commit!]()
+![First commit!](./step-00/git_commit.png)
 
 Congratulations! You've gone from an empty folder to a complete working HTML5 application! Now it just needs some features ;)
 
@@ -104,4 +104,4 @@ The fourth command, `npm run watch`, is a variation on and combination of the fi
 
 Keep these command in mind, but they will be repeated again a few times throughout the tutorial.
 
-Time now to write actual project code! [Step 1]()
+Time now to write actual project code! [Step 1](./step-1)
