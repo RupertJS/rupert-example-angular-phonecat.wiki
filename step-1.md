@@ -49,7 +49,7 @@ angular.module('phonecat', [
 
 Save these files, make sure Rupert is running (run `npm start` if it is not), and visit the page in your browser.
 
-![Including a temlpate]()
+![Including a temlpate](./step-01/two_phones.png)
 
 One of the biggest early draws to Angular is the two-way data binding and custom HTML elements, and this is our first example of those. The `ng-include` tag is a new HTML tag, defined by Angular. `ng-include` will find a fragment of HTML and replace itself with that content. To find the path for the included fragment, Angular will evaluate the `src` attribute. In later steps the value will come from a variable, but for now the literal string `'main'`.
 
