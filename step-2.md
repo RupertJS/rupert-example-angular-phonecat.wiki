@@ -77,10 +77,10 @@ The `beforeEach` function declares operations to perform before the test, and is
 
 The `it` function finally declares the test itself. The function body checks certain properties of the `sut`, and in this case makes an assertion that there are 3 phones in the list. Assertions are started with the `should` property on an object; in this case, the `length` of the `sut.phones` array. The `equal` method on `should` does the final check; if the two values `sut.phones.length` and `3` are equal, nothing will happen and the test will finish. If they are not equal, `should.equal` will throw an exception, the test will fail, and the failure will be printed in the test runner.
 
-That's a lot of background! To see it in action, stop the server if it's running, and run `npm test`. 
+That's a lot of background! To see it in action, stop the server if it's running, and run `npm test`.
 
-![First little tests]()
+![First little tests](./step-02/tests.png)
 
 Those little green checkmarks mean everything's working as planned!
 
-
+Moving on, we can [add some Angular functionality](step-3)!
