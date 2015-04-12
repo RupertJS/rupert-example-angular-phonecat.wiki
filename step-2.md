@@ -48,6 +48,37 @@ If you hadn't stopped the Rupert server from the previous step, you can now just
 
 ![Phones from the controller]()
 
+To use Angular and other libraries, we have to declare them to `jshint`, a tool that automatically checks your code against common programming errors. Specifically, we want to open the file `.jshintrc` in the root folder of the project, and edit the section called `globals`. We'll add definitions for several library functions. When you're done adding these, the entire `.jshintrc` should look like this (most are already correct):
+
+```
+{
+  "browser": true,
+  "node": false,
+  "camelcase": false,
+  "eqeqeq": true,
+  "indent": 2,
+  "quotmark": "single",
+  "newcap": true,
+  "trailing": true,
+  "undef": true,
+  "unused": true,
+  "latedef": "nofunc",
+  "globals": {
+    "__dirname": true,
+    "module": true,
+    "require": true,
+    "angular": true,
+    "describe": false,
+    "it": false,
+    "beforeEach": false,
+    "module": false,
+    "inject": false
+  }
+}
+```
+
+For a full list of these configurations, refer to the [`jshint` documentation](http://jshint.com/docs/options/).
+
 At this point, the application has some business logic. Unit tests are pieces of code that automatically can verify certain behaviors of the application. Make the file `./src/client/phones/phone-controller_test.js` and fill it with this content.
 
 ```javascript
