@@ -2,6 +2,8 @@
 
 In the last tutorial step, the `main-template` had a hard-coded list of two phones. In this step, the hard coded list gets replaced with a controller and an Angular `ng-repeat` directive to render the entire list.
 
+## Phone Controller
+
 First, create a controller in `./src/client/phones/phone-controller.js` to manage the list of data.
 
 ```javascript
@@ -20,6 +22,8 @@ function PhoneController(){
 }
 ```
 
+## Main Template
+
 Change `./src/client/main-template.html` to not have the hard-coded data, but to use the `PhoneController` from above:
 
 ```html
@@ -35,6 +39,8 @@ Change `./src/client/main-template.html` to not have the hard-coded data, but to
 
 In this template, the `ng-controller` tells Angular to instantiate a `PhoneController` and assigns the instance to the template variable `state`. The constructor adds a list of three phones to the `phones` property. Back in the template, the `ng-repeat` loops over that array, assigning each entry to `phone` and duplicating the `<li>` tag and its contents. The `{{ phone.name }}` and `{{ phone.snippet }}` are Angular interpolations, and will fill in the content from the `phone` data.
 
+## App Main
+
 One edit is necessary in `./src/client/main.js` to wire the pieces together. Add `'phonecat.phones.controller'` to the dependency list.
 
 ```javascript
@@ -47,6 +53,8 @@ angular.module('phonecat', [
 If you hadn't stopped the Rupert server from the previous step, you can now just refresh your browser and see your changes.
 
 ![Phones from the controller]()
+
+## JSHint
 
 To use Angular and other libraries, we have to declare them to `jshint`, a tool that automatically checks your code against common programming errors. Specifically, we want to open the file `.jshintrc` in the root folder of the project, and edit the section called `globals`. We'll add definitions for several library functions. When you're done adding these, the entire `.jshintrc` should look like this (most are already correct):
 
@@ -78,6 +86,8 @@ To use Angular and other libraries, we have to declare them to `jshint`, a tool 
 ```
 
 For a full list of these configurations, refer to the [`jshint` documentation](http://jshint.com/docs/options/).
+
+## Unit Testing
 
 At this point, the application has some business logic. Unit tests are pieces of code that automatically can verify certain behaviors of the application. Make the file `./src/client/phones/phone-controller_test.js` and fill it with this content.
 
