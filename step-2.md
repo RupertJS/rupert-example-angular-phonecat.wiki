@@ -20,7 +20,7 @@ function PhoneController(){
 }
 ```
 
-Change `./src/client/main-template.jade` to not have the hard-coded data, but to use the `PhoneController` from above:
+Change `./src/client/main-template.html` to not have the hard-coded data, but to use the `PhoneController` from above:
 
 ```html
 <div ng-controller="PhoneController as state">
